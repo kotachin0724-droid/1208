@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f7f5ef">
+  <meta name="description" content="查詢客語拼音與多國語言對照，探索客語歌曲創作靈感，產生可直接使用的 AI 音樂提示。">
+  <title>山歌簿｜客語拼音與創作靈感</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+TC:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="山歌簿首頁"><span class="brand-mark">山</span><span>山歌簿<span class="brand-sub">Hakka Songbook</span></span></a>
+    <nav aria-label="主要導覽"><a class="nav-link active" href="#dictionary">拼音對照</a><a class="nav-link" href="#ideas">創作靈感</a></nav>
+    <a class="top-cta" href="#studio">開始寫一首歌 <span>↗</span></a>
+  </header>
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy"><div class="eyebrow"><span class="live-dot"></span> 一起聽見土地的聲音</div><h1>把客家話，<br>唱成<span class="brush">自己的歌。</span></h1><p>查一個詞、找一點靈感，讓熟悉的山風、茶香與日常，慢慢長成一首歌。</p><div class="hero-actions"><a class="button button-dark" href="#dictionary">查拼音 <span>↓</span></a><a class="text-button" href="#studio">我想寫歌 <span>↗</span></a></div><div class="hero-note"><div class="note-avatars"><i>𠊎</i><i>山</i><i>歌</i></div><span>為每一種腔調，留一個發聲的位置</span></div></div>
+      <div class="hero-art" aria-label="山巒與茶田插畫"><div class="sun"></div><div class="cloud cloud-one"></div><div class="cloud cloud-two"></div><div class="mountain mountain-back"></div><div class="mountain mountain-mid"></div><div class="mountain mountain-front"></div><div class="field field-one"></div><div class="field field-two"></div><div class="field field-three"></div><div class="art-label"><span>山歌採集 · 01</span><b>山个風<br>吹過茶園</b><small>THE WIND OVER THE TEA FIELDS</small></div><span class="art-stamp">𠊎<br>愛<br>唱歌</span><span class="art-caption">新竹・北埔 ／ 晨光 06:12</span></div>
+      <div class="hero-index">01 — 03</div>
+    </section>
+    <section class="quick-strip"><span>從一句客家話開始</span><b>𠊎想你</b><span class="strip-pinyin">ngaiˇ siongˋ ngiˇ</span><span class="strip-meaning">我想你</span><span class="strip-line"></span><a href="#dictionary">探索更多詞句 <span>↗</span></a></section>
+    <section class="section dictionary-section" id="dictionary">
+      <div class="section-heading"><div><div class="eyebrow"><span class="section-number">01</span> WORDS &amp; SOUNDS</div><h2>一句話，聽見<span class="brush">不同腔調。</span></h2><p>先選一個詞，看看它在不同語言裡怎麼發聲。</p></div><div class="heading-side">資料為常用詞示例<br>腔調、拼寫依地區與使用情境可能不同</div></div>
+      <div class="dictionary-tools"><label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="搜尋中文、拼音或意思…" aria-label="搜尋詞語"></label><div class="filter-pills" role="group" aria-label="詞類篩選"><button class="filter active" data-filter="全部">全部</button><button class="filter" data-filter="日常">日常</button><button class="filter" data-filter="自然">自然</button><button class="filter" data-filter="情感">情感</button></div></div>
+      <div class="table-wrap"><table><thead><tr><th>客家話・四縣腔</th><th>海陸腔</th><th>華語</th><th>English</th><th>日本語</th><th>詞類</th></tr></thead><tbody id="dictionaryBody"></tbody></table><div class="empty-state" id="emptyState" hidden>沒有找到相符的詞，換個關鍵字試試？</div></div>
+      <div class="table-foot"><span id="resultCount">顯示 0 筆詞句</span><span>羅馬字採台灣客語拼音常用標示・部分海外語言為語意翻譯</span></div>
+    </section>
+    <section class="quote-band"><div class="quote-mark">“</div><p>山歌毋使學，開嘴就會唱。<span> — 客家諺語</span></p><div class="quote-aside">一首歌，可以從一句<br>聽過很多次的話開始。</div><span class="quote-leaf">✳</span></section>
+    <section class="section ideas-section" id="ideas"><div class="section-heading"><div><div class="eyebrow"><span class="section-number">02</span> INSPIRATION LIBRARY</div><h2>靈感已經在<span class="brush">路上。</span></h2><p>從生活裡撿起一個畫面，讓它長成你的下一首歌。</p></div><button class="button button-outline" id="randomIdea">✳　給我一點靈感</button></div><div class="idea-grid" id="ideaGrid"></div></section>
+    <section class="studio-section" id="studio"><div class="studio-intro"><div class="eyebrow"><span class="section-number">03</span> YOUR SONG STUDIO</div><h2>下一首山歌，<br>換你來寫。</h2><p>選好主題與聲音，整理成一份可以帶走的創作草稿。</p><div class="studio-quote">「毋使寫到完美，先寫出第一句就好。」</div><div class="studio-doodle">✳</div></div><div class="studio-form"><div class="form-row"><label>這首歌想唱什麼？<select id="themeSelect"></select></label><label>想要什麼曲風？<select id="genreSelect"></select></label></div><div class="form-row"><label>今天的心情<select id="moodSelect"></select></label><label>速度大約<select id="tempoSelect"><option value="慢板，約 72 BPM">慢板・72 BPM</option><option value="中板，約 96 BPM" selected>中板・96 BPM</option><option value="輕快，約 116 BPM">輕快・116 BPM</option><option value="明亮活潑，約 128 BPM">活潑・128 BPM</option></select></label></div><div class="form-row"><label>選一個腔調<select id="dialectSelect"><option>四縣腔</option><option>海陸腔</option><option>大埔腔</option><option>饒平腔</option><option>詔安腔</option><option>不指定</option></select></label><label>主要樂器<select id="instrumentSelect"><option>月琴、木吉他與弦樂</option><option>木吉他與口琴</option><option>月琴與手鼓</option><option>鋼琴與大提琴</option><option>電子合成器與鼓機</option><option>嗩吶與傳統打擊樂</option></select></label></div><button class="button button-dark generate-button" id="generateSong">✦　生成我的創作草稿 <span>↗</span></button><div class="output-card" id="outputCard" hidden><div class="output-head"><div><span class="output-kicker">YOUR FIRST DRAFT</span><h3 id="outputTitle">一首新歌</h3></div><button class="copy-button" id="copyPrompt">複製 AI Prompt　↗</button></div><div class="draft-grid"><div class="draft-block"><span>歌曲畫面</span><p id="outputScene"></p></div><div class="draft-block"><span>歌詞起點</span><p id="outputLyrics"></p></div></div><div class="prompt-block"><div class="prompt-title"><span>✦</span> AI 音樂生成 Prompt</div><p id="outputPrompt"></p></div><div class="copy-status" id="copyStatus" aria-live="polite"></div></div></div></section>
+    <section class="closing"><div class="closing-spark">✳</div><p>你的聲音，也是客家故事的一部分。</p><span>講一句、唱一句，山歌就會繼續傳落去。</span><a href="#home">回到頂端 ↑</a></section>
+  </main><footer><a class="brand footer-brand" href="#home"><span class="brand-mark">山</span><span>山歌簿<span class="brand-sub">Hakka Songbook</span></span></a><span>為正在長大的客家聲音，做一本可以一起寫的歌簿。</span><span>© 2026 山歌簿・學習與創作參考</span></footer>
+  <script src="app.js"></script>
+</body></html>
